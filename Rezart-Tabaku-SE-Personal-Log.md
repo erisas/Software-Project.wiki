@@ -1,4 +1,9 @@
 # Rezart Tabaku SE Personal Log
+**March 29 2016**
+
+This week I was responsible for eliciting the non-functional requirements of the Caduceus System.
+I was the one to supervise the Requirements document, which meant streamline the structure and add coherence to the
+individual sections created by everyone else.
 
 **March 22 2016**
 
