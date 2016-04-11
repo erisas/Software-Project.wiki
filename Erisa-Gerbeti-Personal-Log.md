@@ -8,3 +8,6 @@ user scenarios.
 Today we met with the members of the group to divide the other tasks that need to be finish. The aim for  
 this week is to finish with the use cases. We were all given to draw specific use cases based on the user  
 scenarios. I will be responsible for the Doctor Use Cases. 
+
+### April 12 2016
+This week I have worked with the use cases for doctor scenarios.
